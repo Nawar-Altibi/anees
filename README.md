@@ -82,6 +82,8 @@ A mother at home, a son abroad, and one reading of the Quran between them. Every
 
 The next prayer, the whole day, or a short dhikr that changes with each prayer. They stay right while the app is closed.
 
+Want it closer still? The next prayer can stay among your notifications, without a sound, with its time and what is left until it. Pull it open to see the whole day.
+
 ## And through the day
 
 <img src="docs/readme/more.webp" alt="Four phones: the misbaha at 21 of 33, the prayer times of Damascus, the qibla compass, and a dua for someone who does not know about it" width="100%" />
